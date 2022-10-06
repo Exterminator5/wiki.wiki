@@ -5,7 +5,7 @@ A high-level language is one that is user-oriented in that it has been designed 
 
 A low-level language is machine-oriented. Low-level programs are expressed in terms of the machine operations that must be performed to carry out a task.
 
-[The difference between High Level and Low Level languages]( https://isaaccomputerscience.org › programming_languages)
+[isaaccomputerscience.org]( https://isaaccomputerscience.org › programming_languages)
 
 
 
