@@ -27,7 +27,6 @@ Low Level Language
 1.	It is a machine friendly language.
 2.	Low level language is high memory efficient.
 2.	It is tough to understand.
-3.      It is tough to understand.
 4.	It is complex to debug comparatively.
 5.	It is complex to maintain comparatively.
 6.	It is non-portable.
