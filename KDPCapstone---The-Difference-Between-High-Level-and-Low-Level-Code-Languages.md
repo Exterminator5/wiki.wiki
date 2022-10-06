@@ -10,6 +10,7 @@ A low-level language is machine-oriented. Low-level programs are expressed in te
 
 
 
+
                       
 
 	High Level Language	                                        
